@@ -1,16 +1,41 @@
-# React + Vite
+# Rick & Morty Explorer (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación creada con React para consultar personajes de la API oficial de Rick and Morty.
+Permite visualizar personajes, sus imágenes, especies, estado y más información, con paginación
+o carga dinámica según la versión del proyecto.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologías utilizadas
+- React
+- JavaScript (ES6+)
+- Fetch API / Axios
+- Hooks (useState, useEffect)
+- CSS / Tailwind / estilos propios (según tu caso)
+- Vite (si el proyecto fue creado con Vite)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 Funcionalidades
+- Listado de personajes
+- Mostrar imagen, nombre, especie y estado
+- Paginación o carga automática (infinite scroll si lo añadiste)
+- Peticiones a API externa real
+- Renderizado dinámico de tarjetas
+- Manejo de estados con hooks
 
-## React Compiler
+## 📁 Estructura del proyecto
+src/
+├── components/
+├── pages/
+├── App.jsx
+├── main.jsx
+public/
+index.html
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Qué aprendí
+- Consumo de APIs REST desde React
+- Manejo de hooks: useState, useEffect
+- Renderizado condicional
+- Gestión de componentes
+- Bucles de renderización con `.map()`
+- Integración con Vite
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📄 Licencia
+Proyecto con fines educativos.
